@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_rank"
+        android:icon="@drawable/ranking_star_solid"
+        android:title="@string/title_rank" />
+
+    <item
+        android:id="@+id/navigation_alternative"
+        android:icon="@drawable/money"
+        android:title="@string/title_alternative" />
+
+    <item
+        android:id="@+id/navigation_criteria"
+        android:icon="@drawable/criteria"
+        android:title="@string/title_criteria" />
+
+</menu>

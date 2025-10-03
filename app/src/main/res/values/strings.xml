@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Rekomendasi Bubur</string>
+    <string name="title_rank">Rank</string>
+    <string name="title_alternative">Alternative</string>
+    <string name="title_criteria">Criteria</string>
+    <string name="id">ID</string>
+    <string name="c1">C1</string>
+    <string name="criteria">Criteria</string>
+    <string name="flavor">Flavor</string>
+    <string name="weight">Weight</string>
+    <string name="weight_value">7</string>
+    <string name="normalize">Normalize</string>
+    <string name="normalizeValue">0,1</string>
+    <string name="rank">Rank</string>
+    <string name="alternative_name">Alternative</string>
+    <string name="score">Score</string>
+    <string name="size">Size</string>
+    <string name="price">Price</string>
+    <string name="total_sales">Total Sales</string>
+    <string name="no_text">There is no alternative</string>
+    <string name="save">Save</string>
+    <string name="score_size">Score Size</string>
+    <string name="score_flavor">Score Flavor</string>
+    <string name="score_price">Score Price</string>
+    <string name="score_total_sales">Score Total Sales</string>
+    <string name="alternative">Alternative Name</string>
+</resources>

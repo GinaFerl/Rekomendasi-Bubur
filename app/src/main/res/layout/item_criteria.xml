@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="6dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1,2,3"
+        android:padding="12dp">
+
+        <!-- Baris judul -->
+        <TableRow>
+            <TextView
+                android:id="@+id/tvID"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:text="@string/id"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvCriteria"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:text="@string/criteria"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvWeight"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:text="@string/weight"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvNormalize"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:text="@string/normalize"
+                android:textStyle="bold"
+                android:gravity="center" />
+        </TableRow>
+
+        <!-- Baris isi -->
+        <TableRow>
+            <TextView
+                android:id="@+id/tvIDValue"
+                android:text="@string/c1"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvCriteriaValue"
+                android:text="@string/flavor"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvWeightValue"
+                android:text="@string/weight_value"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvNormalizeValue"
+                android:text="@string/normalizeValue"
+                android:gravity="center" />
+        </TableRow>
+
+    </TableLayout>
+</com.google.android.material.card.MaterialCardView>
